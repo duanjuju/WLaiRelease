@@ -7,28 +7,28 @@ WLai 是一个本地优先的 AI 视频导演工作台。可以从剧本生成�
 这个仓库提供**安装包下载**和**产品主页**。
 
 - [WLai 官网](https://duanjuju.github.io/WLaiRelease/)
-- [下载 v0.1.0](https://duanjuju.github.io/WLaiRelease/#download) · [分享二维码卡片](https://duanjuju.github.io/WLaiRelease/assets/wlai-share-card.png)
+- [下载 v0.1.1](https://duanjuju.github.io/WLaiRelease/#download) · [更新日志](WLai-v0.1.1-changelog.md) · [分享二维码卡片](https://duanjuju.github.io/WLaiRelease/assets/wlai-share-card.png)
 
 ## 下载
 
 | 系统 | GitHub 源站 | CDN 加速 |
 | --- | --- | --- |
-| Windows x64 | [下载](https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.0/WLai-win-x64-v0.1.0.exe) | [下载](https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.0/WLai-win-x64-v0.1.0.exe) |
-| macOS Apple Silicon（M 系列） | [下载](https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.0/WLai-mac-arm64-v0.1.0.dmg) | [下载](https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.0/WLai-mac-arm64-v0.1.0.dmg) |
-| macOS Intel | [下载](https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.0/WLai-mac-x64-v0.1.0.dmg) | [下载](https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.0/WLai-mac-x64-v0.1.0.dmg) |
+| Windows x64 | [下载](https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-win-x64-v0.1.1.exe) | [下载](https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-win-x64-v0.1.1.exe) |
+| macOS Apple Silicon（M 系列） | [下载](https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-arm64-v0.1.1.dmg) | [下载](https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-arm64-v0.1.1.dmg) |
+| macOS Intel | [下载](https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-x64-v0.1.1.dmg) | [下载](https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-x64-v0.1.1.dmg) |
 
-升级时请先退出 WLai，再下载对应系统的安装包并按提示安装。每个安装包的 SHA-256 校验值可在 [GitHub Release](https://github.com/duanjuju/WLaiRelease/releases/tag/v0.1.0) 查看。
+升级时请先退出 WLai，再下载对应系统的安装包并按提示安装。每个安装包的 SHA-256 校验值可在 [GitHub Release](https://github.com/duanjuju/WLaiRelease/releases/tag/v0.1.1) 查看。
 
 发布新版本时，更新 `index.html` 中的版本号、三个平台的实际文件名及 GitHub/CDN 下载链接，并同步本页；官网地址和二维码指向固定 Pages 主页，不随版本变化。CDN 加速是第三方服务，不保证持续可用，失效时使用 GitHub 源站链接。
 
 ```bash
 # macOS / Linux
-shasum -a 256 WLai-mac-arm64-v0.1.0.dmg
+shasum -a 256 WLai-mac-arm64-v0.1.1.dmg
 ```
 
 ```powershell
 # Windows
-Get-FileHash .\WLai-win-x64-v0.1.0.exe -Algorithm SHA256
+Get-FileHash .\WLai-win-x64-v0.1.1.exe -Algorithm SHA256
 ```
 
 将输出值与 GitHub Release 页面对应安装包的 SHA-256 摘要比较。
