@@ -52,57 +52,74 @@
   </section>
   <div class="wrap">
   <section id="download">
-    <h2>下载 WLai <span id="ver">v0.1.1</span></h2>
+    <h2>下载 WLai <span id="ver">v0.1.2</span></h2>
     <div class="grid">
       <article class="card dl" data-os="win">
-        <h3>Windows x64</h3><p><code>WLai-win-x64-v0.1.1.exe</code></p>
+        <h3>Windows x64</h3><p><code>WLai-win-x64-v0.1.2.exe</code></p>
         <div class="download-links">
-          <a href="https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-win-x64-v0.1.1.exe" aria-label="GitHub 源站 Windows x64 安装包">GitHub 源站</a>
-          <a href="https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-win-x64-v0.1.1.exe" aria-label="CDN 加速下载 Windows x64 安装包">CDN 加速</a>
+          <a href="https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.2/WLai-win-x64-v0.1.2.exe" aria-label="GitHub 源站 Windows x64 安装包">GitHub 源站</a>
+          <a href="https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.2/WLai-win-x64-v0.1.2.exe" aria-label="CDN 加速下载 Windows x64 安装包">CDN 加速</a>
         </div>
       </article>
       <article class="card dl" data-os="mac-arm">
-        <h3>macOS Apple Silicon</h3><p><code>WLai-mac-arm64-v0.1.1.dmg</code></p>
+        <h3>macOS Apple Silicon</h3><p><code>WLai-mac-arm64-v0.1.2.dmg</code></p>
         <div class="download-links">
-          <a href="https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-arm64-v0.1.1.dmg" aria-label="GitHub 源站 macOS Apple Silicon 安装包">GitHub 源站</a>
-          <a href="https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-arm64-v0.1.1.dmg" aria-label="CDN 加速下载 macOS Apple Silicon 安装包">CDN 加速</a>
+          <a href="https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.2/WLai-mac-arm64-v0.1.2.dmg" aria-label="GitHub 源站 macOS Apple Silicon 安装包">GitHub 源站</a>
+          <a href="https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.2/WLai-mac-arm64-v0.1.2.dmg" aria-label="CDN 加速下载 macOS Apple Silicon 安装包">CDN 加速</a>
         </div>
       </article>
       <article class="card dl" data-os="mac-x64">
-        <h3>macOS Intel</h3><p><code>WLai-mac-x64-v0.1.1.dmg</code></p>
+        <h3>macOS Intel</h3><p><code>WLai-mac-x64-v0.1.2.dmg</code></p>
         <div class="download-links">
-          <a href="https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-x64-v0.1.1.dmg" aria-label="GitHub 源站 macOS Intel 安装包">GitHub 源站</a>
-          <a href="https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.1/WLai-mac-x64-v0.1.1.dmg" aria-label="CDN 加速下载 macOS Intel 安装包">CDN 加速</a>
+          <a href="https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.2/WLai-mac-x64-v0.1.2.dmg" aria-label="GitHub 源站 macOS Intel 安装包">GitHub 源站</a>
+          <a href="https://ghproxy.net/https://github.com/duanjuju/WLaiRelease/releases/download/v0.1.2/WLai-mac-x64-v0.1.2.dmg" aria-label="CDN 加速下载 macOS Intel 安装包">CDN 加速</a>
         </div>
       </article>
     </div>
-    <p class="note">CDN 由第三方 ghproxy.net 提供。如遇下载失败，可使用 GitHub 源站。 <a href="https://github.com/duanjuju/WLaiRelease/releases/tag/v0.1.1">GitHub Release 与 SHA-256</a> · <a href="https://github.com/duanjuju/WLaiRelease/releases">全部版本</a> · <a href="#share-card">分享 WLai</a></p>
+    <p class="note">CDN 由第三方 ghproxy.net 提供。如遇下载失败，可使用 GitHub 源站。 <a href="https://github.com/duanjuju/WLaiRelease/releases/tag/v0.1.2">GitHub Release 与 SHA-256</a> · <a href="https://github.com/duanjuju/WLaiRelease/releases">全部版本</a> · <a href="#share-card">分享 WLai</a></p>
     <details id="changelog">
-      <summary>v0.1.1 更新日志</summary>
-      <h3>画布助手与 Hermes</h3>
+      <summary>v0.1.2 更新日志</summary>
+      <p>本次版本汇总 v0.1.1（提交 <code>13dd329</code>）至 v0.1.2（提交 <code>081f48e</code>）之间的全部用户可见更新及发布改进。</p>
+      <h3>画布助手、资产生成与 Hermes</h3>
       <ul>
-        <li>画布资产任务接入 Hermes 原生会话，支持在会话中读取 Word（DOCX）附件和执行内置 Skill。生成的资产 Markdown 通过校验后可导入画布，校验失败会提示原因。</li>
-        <li>助手可以显示并保存 Hermes 交互记录，每条回复标注所用模型。发送后清空输入框，失败的请求可在原问题下重试。</li>
-        <li>能力菜单可搜索内置 Skill，并手动导入本地 Skill。改进模型不可用与额度不足的提示。</li>
+        <li>画布资产生成改用更可靠的 Hermes 原生交付流程：校验 Skill 交付和复核状态，阻止未验证产物进入画布，并支持恢复已完成但尚未导入的资产草稿。</li>
+        <li>更新资产提取提示词、复核规则和输出模板；合并重复读取、搜索与修补，资产文件名使用剧本标题，不再在聊天中展示草稿片段。</li>
+        <li>修复画布附件分流：选中「资产生成」时，即使带图片也优先交给该 Skill；普通图片问答则交给当前所选视觉模型。分镜保留现有的选集、生成与导入流程。</li>
+        <li>助手提问支持编辑和复制；编辑重发沿用原请求参数，保留原问答，在对话末尾追加新一轮。输入区高度可调，附件单行排列；侧栏可拖宽，画布在松手后更新视口。</li>
+        <li>停用已归档的内置 Skill，保留手动导入；更新「资产生成」「分镜-速」名称，并隐藏 Bot 模式和剧组角色入口。</li>
+        <li>内置浏览器的网页提示词操作须从应用菜单明确选择；点击项目侧栏空白轨道不再误开侧栏。</li>
       </ul>
-      <h3>分镜、画布与剧本</h3>
+      <h3>画布、工作区与媒体</h3>
       <ul>
-        <li>修复批量分镜的排布。同一页有多张分镜信息卡时，各组镜头在对应卡片右侧横排。单份分镜和拖入的分镜 Markdown 每 10 个镜头换行，整理画布时按实际占位避让。</li>
-        <li>优化密集画布的节点与连线绘制、缩略图加载、小地图导航、场次切换和自动保存。连线默认显示，可通过左下角独立按钮切换显隐。</li>
-        <li>减少长剧本导入、目录定位和场次切换时的渲染开销。场次栏固定显示四项，保留剧本窗口描边。</li>
-        <li>改进资产索引增量更新、参考媒体读取和手动下载，减少重复扫描、文件读取和编码。</li>
+        <li>本地媒体拖入画布时显示导入状态，复制后即可预览，媒体时长随后补齐；修复音频节点及音乐提示输入区的横向缩放。</li>
+        <li>优化素材下载：本地文件可直接复制，减少不必要的重复读取和转码。</li>
+        <li>视频任务的自动拉取窗口延长至 30 分钟，超时后仍可手动拉取结果；6home 音乐任务等待时间延长至 10 分钟。</li>
+        <li>暂时下线工作区预览、时间轴面板、助手时间轴排列及画布节点加入时间轴入口；同步调整新手引导与使用手册，保留相关底层数据以便后续恢复。</li>
       </ul>
-      <h3>数据、账号与桌面</h3>
+      <h3>项目与数据可靠性</h3>
       <ul>
-        <li>「设置 → 文件与保存」可分别调整应用与 AI 配置、文档缓存和项目目录的位置。切换项目根目录时，迁移项目文件并保留原目录。</li>
-        <li>6home 支持使用系统安全存储记住登录信息，在启动或明确会话失效时尝试续登。网络临时不可用时保留本地登录状态。</li>
-        <li>记住主窗口的位置与尺寸，修复 Windows 上助手进度点停止动画的问题。</li>
-        <li>项目识别与导入统一为 WLai 格式。旧品牌项目、配置和资料不再自动迁入，升级前请保留原目录备份。</li>
+        <li>工作区清单损坏时保留原文件和恢复备份；初始化时保护有效备份，避免用损坏数据覆盖可恢复状态。</li>
+        <li>导入、导出项目压缩包时安全重写项目引用；迁移项目目录时一并移动实时事件日志，并收窄缓存迁移范围及校验条件。</li>
+        <li>项目引用暂时不可访问时保留原引用，避免网络或磁盘短暂异常造成项目内容丢失。</li>
       </ul>
-      <h3>构建与安装</h3>
+      <h3>6home 登录与音频上传</h3>
       <ul>
-        <li>修复 Electron 与渲染端的构建问题，统一 Node.js、pnpm 和 Vite 的解析与调用。</li>
-        <li>改进 macOS 和 Windows 打包流程，包括随包 Python、Hermes 运行时、内置画布 Skill 和安装包校验。</li>
+        <li>登录改为由用户明确操作；手动登录后按条件续登，避免启动时意外使用已记住的凭据自动登录。</li>
+        <li>修复凭据登录时 Cookie 替换和续登逻辑。视频状态查询发现会话过期时，可续登后重查，不重复提交生成任务；403 不再被误判为登出，并显示服务端拒绝原因。</li>
+        <li>音频参考统一规范为 MP3 上传，并即时显示服务端对格式的拒绝信息。</li>
+      </ul>
+      <h3>Hermes 与安装包</h3>
+      <ul>
+        <li>封装 WLai 与 Hermes 的原生适配层，统一处理会话、活动配置、附件、Skill 调用及审批。临时模型请求失败最多尝试 5 次；额度耗尽或用户取消不重试。补充请求追踪，并修复本地网关的 IPv6 代理例外。</li>
+        <li>隔离随包 Hermes 源码、运行环境和用户缓存，避免误用独立安装的 Hermes；安装版 Skill 扫描路径随之修正。</li>
+        <li>发布构建按实际随包内容确定 Hermes 源码暂存，统一使用锁定的 Python 依赖；随包 Hermes 启动时不再隐式联网安装依赖。</li>
+        <li>改进发布 Python 准备和构建脚本；清理开发启动后残留的 Vite 服务时增加进程与路径条件，减少误结束其他项目进程的风险。</li>
+      </ul>
+      <h3>安装包 SHA-256</h3>
+      <ul>
+        <li>Windows x64 <code>WLai-win-x64-v0.1.2.exe</code>：<code>2f09936f15b902aecce40fc23deee7d6f25deff7f78361d4d1b8c5edcaf9fcaf</code></li>
+        <li>macOS Apple Silicon <code>WLai-mac-arm64-v0.1.2.dmg</code>：<code>0f8e324a80d265107de9806ab7c756d49ab673960692de770b64d598eb2f97d9</code></li>
+        <li>macOS Intel <code>WLai-mac-x64-v0.1.2.dmg</code>：<code>8f6f6f00dafa7711d4c57cd0bff23b3658feb1b1f329c62c677ccab2bbdc3e51</code></li>
       </ul>
     </details>
     <div class="share-card card" id="share-card">
